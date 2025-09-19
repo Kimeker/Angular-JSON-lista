@@ -1,0 +1,28 @@
+<div class="container">
+  <h1 class="title">Checkpoint 3</h1>
+
+  <div class="grid">
+    <div class="card" *ngFor="let card of arrStock; let i = index">
+      <h2>{{ card.name }}</h2>
+      <h2>{{ card.price }} Kr</h2>
+      <h3>Accessories</h3>
+      <p>{{ card.description }}</p>
+      <p>{{ card.details.stock[0].amount }} I lager</p>
+      <p
+        class="line"
+        [ngClass]="
+          card.details.stock[0].available ? 'text-green-400' : 'text-red-500'
+        "
+      >
+        {{ card.details.stock[0].available ? "Finns i lager" : "Slut i lager" }}
+      </p>
+
+      <h2>Recension:</h2>
+      <div *ngFor="let rating of card.details.rating; let j = index">
+        <p>{{ rating.rate }}⭐</p>
+        <p><span class="font-bold">Av:</span> {{ rating.user }}</p>
+        <p><span class="font-bold">Kommentar:</span> {{ rating.comment }}</p>
+      </div>
+    </div>
+  </div>
+</div>

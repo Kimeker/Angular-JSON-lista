@@ -1,0 +1,87 @@
+.container {
+  min-height: 100vh;
+  background-color: #374151;
+  padding: 24px;
+}
+
+.title {
+  font-size: 36px;
+  font-weight: bold;
+  text-align: center;
+  color: #fff;
+  margin-bottom: 32px;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 16px;
+  @media (min-width: 640px) {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  @media (min-width: 1024px) {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+.card {
+  background-color: #1f2937;
+  border-radius: 12px;
+  padding: 24px;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.3);
+  transition: transform 0.3s;
+  color: #fff;
+}
+
+.card:hover {
+  transform: scale(1.05);
+}
+
+.card h2 {
+  font-size: 24px;
+  font-weight: 600;
+}
+
+.card p {
+  font-size: 16px;
+  margin-top: 8px;
+}
+
+.card h3 {
+  font-size: 20px;
+  font-weight: 600;
+  margin-top: 16px;
+  margin-bottom: 8px;
+}
+
+.card ul {
+  list-style-type: none;
+  padding: 0;
+}
+
+.card ul li {
+  font-size: 16px;
+  margin: 4px 0;
+}
+
+.font-bold {
+  font-weight: bold;
+}
+
+.line {
+  border-bottom: 2px solid rgb(255, 255, 255);
+  padding-top: 1rem;
+  padding-bottom: 1rem;
+}
+
+h1, h2, h3, h4, h5 {
+  font-weight: bold;
+}
+
+.text-green-400 {
+  color: green;
+}
+
+.text-red-500 {
+  color: red;
+}

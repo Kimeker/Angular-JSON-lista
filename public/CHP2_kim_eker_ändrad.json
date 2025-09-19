@@ -1,0 +1,100 @@
+[
+    {
+        "id": 1,
+        "name": "Trådlös mus",
+        "description": "Ergonomisk mus med DPI på 16000",
+        "price": 300,
+        "category": "accessories",
+        "details": {
+            "stock": [
+                {
+                    "amount": 100,
+                    "available": true
+                }
+            ],
+            "rating": [
+                {
+                    "rate": 4.5,
+                    "user": "kim eker",
+					"comment": "Mycket nöjd med musen!"
+                }
+            ]
+        }
+    },
+    {
+        "id": 2,
+        "name": "Tangentbord",
+        "description": "Ergonomiskt tangentbord med programmerbara knappar och full RGB",
+        "price": 1500,
+        "category": "accessories",
+        "details": {
+            "stock": [
+                {
+                    "amount": 50,
+                    "available": true
+                }
+            ],
+            "rating": [
+                {
+                    "rate": 4,
+					"user": "lisa lisasson",
+					"comment": "Tangentbordet var bekvämt och smidigt men tycker att anpassningsmöjligheterna är lite dåliga"
+                }
+            ]
+        }
+    },
+    {
+        "id": 3,
+        "name": "Datorskärm",
+        "description": "144hz 4k skärm med 1ms i responstid",
+        "price": 3000,
+        "category": "accessories",
+        "details": {
+            "stock": [
+                {
+                    "amount": 0,
+                    "available": false
+                }
+            ],
+            "rating": [
+                {
+                    "rate": 4.9,
+					"user": "Anders Larsson",
+					"comment": "bra skärm"
+                },
+                {
+                    "rate": 4.5,
+					"user": "Per persson",
+					"comment": "Fantastisk skärm med smidiga inställningar och fin bild hade velat kunna höja den mer"
+                }
+            ]
+        }
+    },
+    {
+        "id": 4,
+        "name": "Headset",
+        "description": "trådlöst headset med 50mm membran, batteritid på upp till 200 timmar",
+        "price": 2990,
+        "category": "accessories",
+        "details": {
+            "stock": [
+                {
+                    "amount": 729,
+                    "available": true
+                }
+            ],
+            "rating": [
+                {
+                    "rate": 3.9,
+					"user": "Anonym",
+					"comment": "Inte helt nöjd med batteritiden"
+                },
+                {
+                    "rate": 4.9,
+					"user": "Karl Karlsson",
+					"comment": "Bra headset"
+                }
+            ]
+        }
+    }
+]
